@@ -1,0 +1,79 @@
+
+$transparent: rgba(255, 255, 255, 0);
+$color: rgba(255, 255, 255, 0.25);
+$color-2: rgba(255, 255, 255, 0.3);
+$color-3: rgba(255, 255, 255, 0.25);
+
+$background: lighten(mediumspringgreen, 5%);
+$background-2: darkturquoise;
+
+$width: 1.5em;
+$height: 11em;
+
+$width-2: 2.3em;
+$height-2: 8em;
+
+$width-3: 3.5em;
+$height-3: 11em;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  overflow: hidden;
+  background: radial-gradient(
+        $width $height/1.75 at $width * 1.3,
+        $transparent 50%,
+        $color 50%,
+        $color 55%,
+        $transparent 55%
+      )
+      0 0,
+    radial-gradient(
+        $width $height/1.75 at -#{$width * 0.3},
+        $transparent 50%,
+        $color 50%,
+        $color 55%,
+        $transparent 55%
+      )
+      $width $height/2,
+    radial-gradient(
+        $width-2 $height-2/1.75 at $width-2 * 1.3,
+        $transparent 50%,
+        $color-2 50%,
+        $color-2 55%,
+        $transparent 55%
+      )
+      0 0,
+    radial-gradient(
+        $width-2 $height-2/1.75 at -#{$width-2 * 0.3},
+        $transparent 50%,
+        $color-2 50%,
+        $color-2 55%,
+        $transparent 55%
+      )
+      $width-2 $height-2/2,
+    radial-gradient(
+        $width-3 $height-3/1.75 at $width-3 * 1.3,
+        $transparent 50%,
+        $color-3 50%,
+        $color-3 55%,
+        $transparent 55%
+      )
+      0 0,
+    radial-gradient(
+        $width-3 $height-3/1.75 at -#{$width-3 * 0.3},
+        $transparent 50%,
+        $color-3 50%,
+        $color-3 55%,
+        $transparent 55%
+      )
+      $width-3 $height-3/2,
+    radial-gradient($background, $background-2);
+  background-color: mediumspringgreen;
+  background-size: $width $height, $width $height, $width-2 $height-2,
+    $width-2 $height-2, $width-3 $height-3, $width-3 $height-3, 100% 100%;
+  background-repeat: repeat;
+}
